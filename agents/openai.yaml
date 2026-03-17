@@ -1,0 +1,7 @@
+interface:
+  display_name: "ADO Planner"
+  short_description: "Plan Azure DevOps work, Features, and PBIs"
+  icon_small: "./assets/azure-devops.png"
+  icon_large: "./assets/azure-devops.png"
+  brand_color: "#0078D4"
+  default_prompt: "Use $ado-planner to create or update an Azure DevOps Feature, create standalone work items, draft or revise the PRD when needed, and shape child PBIs or Tasks from the current context."
